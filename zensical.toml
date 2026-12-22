@@ -3,6 +3,8 @@ site_name = "terraform-aws-bootstrap"
 site_description = "Minimal, opinionated AWS account bootstrap for OpenTofu — aws-nuke config, S3 + KMS state backend, GitHub OIDC + automation role."
 site_author = "Matt Cockayne"
 site_url = "https://aws-bootstrap.iac.phpboyscout.uk"
+repo_url = "https://gitlab.com/phpboyscout/iac/terraform-aws-bootstrap"
+repo_name = "phpboyscout/iac/terraform-aws-bootstrap"
 copyright = """
 Copyright &copy; 2026 Matt Cockayne
 """
